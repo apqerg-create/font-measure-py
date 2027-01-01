@@ -1,0 +1,15 @@
+# Only publish the intended files.
+*
+!.gitignore
+!/fontfile.py
+!/README.md
+!/LICENSE
+
+# Local files and secrets
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.log
+Thumbs.db
+.DS_Store
